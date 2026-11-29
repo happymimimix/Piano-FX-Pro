@@ -1,6 +1,6 @@
 ﻿Folder PATH listing for volume Data
 Volume serial number is 9DB5-5629
-E:\PFX\ROADMAP\CONTENTS
+D:\PFX\ROADMAP\CONTENTS
 ├───DirectX 11 backport
 │   ├───Core
 │   │   ├───hlsl Shaders
@@ -18,14 +18,16 @@ E:\PFX\ROADMAP\CONTENTS
 │   │   ├───libwine.so android port
 │   │   │   └───TODO
 │   │   ├───WineHQ arm
-│   │   │   └───TODO
+│   │   │   ├───TODO
+│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 │   │   └───WineHQ arm64
 │   │       └───TODO
 │   ├───Linux (WineGCC ELF)
 │   │   ├───WineHQ amd64
 │   │   │   └───TODO
 │   │   ├───WineHQ arm
-│   │   │   └───TODO
+│   │   │   ├───TODO
+│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 │   │   ├───WineHQ arm64
 │   │   │   └───TODO
 │   │   └───WineHQ i386
@@ -112,8 +114,12 @@ E:\PFX\ROADMAP\CONTENTS
 │       │   └───6.4
 │       │       └───Testing needed
 │       └───WOA
-│           └───10.0.22000
-│               └───TODO
+│           ├───10.0.22000
+│           │   └───TODO
+│           └───WOW64
+│               ├───10.0.22000
+│               │   └───TODO
+│               └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 ├───Piano-FX Pro
 │   ├───64bit array index
 │   │   ├───Allocate 64bit index on heap
@@ -201,6 +207,7 @@ E:\PFX\ROADMAP\CONTENTS
 │   │       │       └───DONE
 │   │       └───Separate skipped event catchup routine from jumpto
 │   │           └───TODO
+│   ├───New accessviolation-based LZMA stream decompressor
 │   ├───New git-based about screen
 │   │   ├───Parse commit
 │   │   │   └───TODO
@@ -224,6 +231,39 @@ E:\PFX\ROADMAP\CONTENTS
 │   │       │   └───DONE
 │   │       └───Reversed state update
 │   │           └───DONE
+│   ├───New meta event - Camera Event
+│   │   ├───Implementation
+│   │   │   ├───Generator
+│   │   │   │   └───TODO
+│   │   │   └───Player
+│   │   │       └───TODO
+│   │   └───Planning
+│   │       ├───DONE
+│   │       └───Plan
+│   │           ├───Data[0]
+│   │           │   └───Always 0x00
+│   │           ├───Data[1]
+│   │           │   └───Always 0x0F
+│   │           ├───Data[2]
+│   │           │   ├───High4Bits
+│   │           │   │   ├───Camera 0x10
+│   │           │   │   ├───Config 0x50
+│   │           │   │   ├───Playback 0x20
+│   │           │   │   ├───Render 0x40
+│   │           │   │   └───Statistics 0x30
+│   │           │   └───Low4Bits
+│   │           │       ├───Camera 0x10
+│   │           │       │   ├───EndKey 0x15
+│   │           │       │   ├───OffsetX 0x11
+│   │           │       │   ├───OffsetY 0x12
+│   │           │       │   ├───StartKey 0x14
+│   │           │       │   └───Zoom 0x13
+│   │           │       ├───Config 0x50
+│   │           │       ├───Playback 0x20
+│   │           │       ├───Render 0x40
+│   │           │       └───Statistics 0x30
+│   │           ├───EventID 0x0B
+│   │           └───Size 8
 │   ├───New note counter
 │   │   ├───v2 ms indexed NC Table
 │   │   │   └───DONE
@@ -732,6 +772,11 @@ E:\PFX\ROADMAP\CONTENTS
 │   │   │   └───TODO
 │   │   └───SMF3 Format documentation
 │   │       └───TODO
+│   ├───Encrypt the private key
+│   │   └───Protection tools candidates
+│   │       ├───CodeVirtualizer
+│   │       ├───Virbox
+│   │       └───VMProtect
 │   ├───GDI
 │   │   ├───Design
 │   │   │   └───Almost done, refine needed

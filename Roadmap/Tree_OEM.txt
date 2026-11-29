@@ -1,6 +1,6 @@
 Folder PATH listing for volume Data
 Volume serial number is 9DB5-5629
-E:\PFX\ROADMAP\CONTENTS
+D:\PFX\ROADMAP\CONTENTS
 „¥„Ÿ„Ÿ„ŸDirectX 11 backport
 „    „¥„Ÿ„Ÿ„ŸCore
 „    „    „¥„Ÿ„Ÿ„Ÿhlsl Shaders
@@ -18,14 +18,16 @@ E:\PFX\ROADMAP\CONTENTS
 „    „    „¥„Ÿ„Ÿ„Ÿlibwine.so android port
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ arm
-„    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „    „    „¤„Ÿ„Ÿ„ŸWineHQ arm64
 „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „¥„Ÿ„Ÿ„ŸLinux (WineGCC ELF)
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ amd64
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ arm
-„    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ arm64
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¤„Ÿ„Ÿ„ŸWineHQ i386
@@ -112,8 +114,12 @@ E:\PFX\ROADMAP\CONTENTS
 „        „    „¤„Ÿ„Ÿ„Ÿ6.4
 „        „        „¤„Ÿ„Ÿ„ŸTesting needed
 „        „¤„Ÿ„Ÿ„ŸWOA
-„            „¤„Ÿ„Ÿ„Ÿ10.0.22000
-„                „¤„Ÿ„Ÿ„ŸTODO
+„            „¥„Ÿ„Ÿ„Ÿ10.0.22000
+„            „    „¤„Ÿ„Ÿ„ŸTODO
+„            „¤„Ÿ„Ÿ„ŸWOW64
+„                „¥„Ÿ„Ÿ„Ÿ10.0.22000
+„                „    „¤„Ÿ„Ÿ„ŸTODO
+„                „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „¥„Ÿ„Ÿ„ŸPiano-FX Pro
 „    „¥„Ÿ„Ÿ„Ÿ64bit array index
 „    „    „¥„Ÿ„Ÿ„ŸAllocate 64bit index on heap
@@ -201,6 +207,7 @@ E:\PFX\ROADMAP\CONTENTS
 „    „        „        „¤„Ÿ„Ÿ„ŸDONE
 „    „        „¤„Ÿ„Ÿ„ŸSeparate skipped event catchup routine from jumpto
 „    „            „¤„Ÿ„Ÿ„ŸTODO
+„    „¥„Ÿ„Ÿ„ŸNew accessviolation-based LZMA stream decompressor
 „    „¥„Ÿ„Ÿ„ŸNew git-based about screen
 „    „    „¥„Ÿ„Ÿ„ŸParse commit
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
@@ -224,6 +231,39 @@ E:\PFX\ROADMAP\CONTENTS
 „    „        „    „¤„Ÿ„Ÿ„ŸDONE
 „    „        „¤„Ÿ„Ÿ„ŸReversed state update
 „    „            „¤„Ÿ„Ÿ„ŸDONE
+„    „¥„Ÿ„Ÿ„ŸNew meta event - Camera Event
+„    „    „¥„Ÿ„Ÿ„ŸImplementation
+„    „    „    „¥„Ÿ„Ÿ„ŸGenerator
+„    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„ŸPlayer
+„    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „¤„Ÿ„Ÿ„ŸPlanning
+„    „        „¥„Ÿ„Ÿ„ŸDONE
+„    „        „¤„Ÿ„Ÿ„ŸPlan
+„    „            „¥„Ÿ„Ÿ„ŸData[0]
+„    „            „    „¤„Ÿ„Ÿ„ŸAlways 0x00
+„    „            „¥„Ÿ„Ÿ„ŸData[1]
+„    „            „    „¤„Ÿ„Ÿ„ŸAlways 0x0F
+„    „            „¥„Ÿ„Ÿ„ŸData[2]
+„    „            „    „¥„Ÿ„Ÿ„ŸHigh4Bits
+„    „            „    „    „¥„Ÿ„Ÿ„ŸCamera 0x10
+„    „            „    „    „¥„Ÿ„Ÿ„ŸConfig 0x50
+„    „            „    „    „¥„Ÿ„Ÿ„ŸPlayback 0x20
+„    „            „    „    „¥„Ÿ„Ÿ„ŸRender 0x40
+„    „            „    „    „¤„Ÿ„Ÿ„ŸStatistics 0x30
+„    „            „    „¤„Ÿ„Ÿ„ŸLow4Bits
+„    „            „        „¥„Ÿ„Ÿ„ŸCamera 0x10
+„    „            „        „    „¥„Ÿ„Ÿ„ŸEndKey 0x15
+„    „            „        „    „¥„Ÿ„Ÿ„ŸOffsetX 0x11
+„    „            „        „    „¥„Ÿ„Ÿ„ŸOffsetY 0x12
+„    „            „        „    „¥„Ÿ„Ÿ„ŸStartKey 0x14
+„    „            „        „    „¤„Ÿ„Ÿ„ŸZoom 0x13
+„    „            „        „¥„Ÿ„Ÿ„ŸConfig 0x50
+„    „            „        „¥„Ÿ„Ÿ„ŸPlayback 0x20
+„    „            „        „¥„Ÿ„Ÿ„ŸRender 0x40
+„    „            „        „¤„Ÿ„Ÿ„ŸStatistics 0x30
+„    „            „¥„Ÿ„Ÿ„ŸEventID 0x0B
+„    „            „¤„Ÿ„Ÿ„ŸSize 8
 „    „¥„Ÿ„Ÿ„ŸNew note counter
 „    „    „¥„Ÿ„Ÿ„Ÿv2 ms indexed NC Table
 „    „    „    „¤„Ÿ„Ÿ„ŸDONE
@@ -732,6 +772,11 @@ E:\PFX\ROADMAP\CONTENTS
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¤„Ÿ„Ÿ„ŸSMF3 Format documentation
 „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „¥„Ÿ„Ÿ„ŸEncrypt the private key
+„    „    „¤„Ÿ„Ÿ„ŸProtection tools candidates
+„    „        „¥„Ÿ„Ÿ„ŸCodeVirtualizer
+„    „        „¥„Ÿ„Ÿ„ŸVirbox
+„    „        „¤„Ÿ„Ÿ„ŸVMProtect
 „    „¥„Ÿ„Ÿ„ŸGDI
 „    „    „¥„Ÿ„Ÿ„ŸDesign
 „    „    „    „¤„Ÿ„Ÿ„ŸAlmost done, refine needed
