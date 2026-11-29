@@ -526,6 +526,6 @@ private:
     bool CE_Responded = false;
     bool CE_Disconnect = true;
 
-    char CheatEngineCaption[1 << 19] = { 'C' };
+    char CheatEngineCaption[1 << 23] = { 'C' };
     char Difficulty[1 << 10] = {};
 };

@@ -1664,17 +1664,23 @@ void MainScreen::AdvanceIterators(mms_t llTime, bool bIsJump) {
         m_itNextTempo = static_cast<idx_t>(upper_bound(m_vTempo.begin(), m_vTempo.end(), llTime, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vTempo.begin());
         ExtendFirstMetaEventToFirstNote(m_itNextTempo, m_vTempo);
         if (itCurTempo != m_itNextTempo) ApplyCurrentTempo();
+        
         const idx_t itCurSignature = m_itNextSignature;
         m_itNextSignature = static_cast<idx_t>(upper_bound(m_vSignature.begin(), m_vSignature.end(), llTime, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vSignature.begin());
         ExtendFirstMetaEventToFirstNote(m_itNextSignature, m_vSignature);
         if (itCurSignature != m_itNextSignature) ApplyCurrentSignature();
+        
         const idx_t itCurMarker = m_itNextMarker;
         m_itNextMarker = static_cast<idx_t>(upper_bound(m_vMarkers.begin(), m_vMarkers.end(), llTime, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vMarkers.begin());
         ExtendFirstMetaEventToFirstNote(m_itNextMarker, m_vMarkers);
         if (itCurMarker != m_itNextMarker) ApplyCurrentMarker();
+        
         m_itNextColor = static_cast<idx_t>(lower_bound(m_vColors.begin(), m_vColors.end(), llTime, [&](idx_t index, mms_t target) { return m_vMetaEvents[index]->GetAbsMicroSec() < target; }) - m_vColors.begin());
+        
         m_itNextSysEx = static_cast<idx_t>(lower_bound(m_vSysExEvents.begin(), m_vSysExEvents.end(), llTime, [&](const MIDISysExEvent* message, mms_t target) { return message->GetAbsMicroSec() < target; }) - m_vSysExEvents.begin());
+        
         m_itReplayPosition = static_cast<idx_t>(lower_bound(m_vReplayTable.begin(), m_vReplayTable.end(), llTime, [&](idx_t index, mms_t target) { return m_vEvents[index]->GetAbsMicroSec() < target; }) - m_vReplayTable.begin());
+        
         const mms_t llSub1Sec = llTime - S;
         m_iStartPosSub1Sec = static_cast<idx_t>(lower_bound(m_vEvents.begin(), m_vEvents.end(), llSub1Sec, [&](MIDIChannelEvent* event, mms_t target) { return event->GetAbsMicroSec() < target; }) - m_vEvents.begin());
         m_itReplayPositionSub1Sec = static_cast<idx_t>(lower_bound(m_vReplayTable.begin(), m_vReplayTable.end(), llSub1Sec, [&](idx_t index, mms_t target) { return m_vEvents[index]->GetAbsMicroSec() < target; }) - m_vReplayTable.begin());
@@ -1685,17 +1691,23 @@ void MainScreen::AdvanceIterators(mms_t llTime, bool bIsJump) {
             m_itNextTempo = static_cast<idx_t>(exponential_upper_bound_left(m_vTempo.begin(), m_vTempo.end(), llTime, m_vTempo.begin() + m_itNextTempo, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vTempo.begin());
             ExtendFirstMetaEventToFirstNote(m_itNextTempo, m_vTempo);
             if (itCurTempo != m_itNextTempo) ApplyCurrentTempo();
+            
             const idx_t itCurSignature = m_itNextSignature;
             m_itNextSignature = static_cast<idx_t>(exponential_upper_bound_left(m_vSignature.begin(), m_vSignature.end(), llTime, m_vSignature.begin() + m_itNextSignature, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vSignature.begin());
             ExtendFirstMetaEventToFirstNote(m_itNextSignature, m_vSignature);
             if (itCurSignature != m_itNextSignature) ApplyCurrentSignature();
+            
             const idx_t itCurMarker = m_itNextMarker;
             m_itNextMarker = static_cast<idx_t>(exponential_upper_bound_left(m_vMarkers.begin(), m_vMarkers.end(), llTime, m_vMarkers.begin() + m_itNextMarker, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vMarkers.begin());
             ExtendFirstMetaEventToFirstNote(m_itNextMarker, m_vMarkers);
             if (itCurMarker != m_itNextMarker) ApplyCurrentMarker();
+            
             for (; m_itNextColor != 0 && m_vMetaEvents[m_vColors[m_itNextColor - 1]]->GetAbsMicroSec() >= llTime; --m_itNextColor) ApplyColor(m_vMetaEvents[m_vColors[m_itNextColor - 1]]);
+            
             for (; m_itNextSysEx != 0 && m_vSysExEvents[m_itNextSysEx - 1]->GetAbsMicroSec() >= llTime; --m_itNextSysEx) SendSysEx(m_vSysExEvents[m_itNextSysEx - 1]);
+            
             m_itReplayPosition = static_cast<idx_t>(exponential_lower_bound_left(m_vReplayTable.begin(), m_vReplayTable.end(), llTime, m_vReplayTable.begin() + m_itReplayPosition, [&](idx_t index, mms_t target) { return m_vEvents[index]->GetAbsMicroSec() < target; }) - m_vReplayTable.begin());
+            
             const mms_t llSub1Sec = llTime + S;
             m_iStartPosSub1Sec = static_cast<idx_t>(exponential_lower_bound_left(m_vEvents.begin(), m_vEvents.end(), llSub1Sec, m_vEvents.begin() + m_iStartPosSub1Sec, [&](MIDIChannelEvent* event, mms_t target) { return event->GetAbsMicroSec() < target; }) - m_vEvents.begin());
             m_itReplayPositionSub1Sec = static_cast<idx_t>(exponential_lower_bound_left(m_vReplayTable.begin(), m_vReplayTable.end(), llSub1Sec, m_vReplayTable.begin() + m_itReplayPositionSub1Sec, [&](idx_t index, mms_t target) { return m_vEvents[index]->GetAbsMicroSec() < target; }) - m_vReplayTable.begin());
@@ -1705,17 +1717,23 @@ void MainScreen::AdvanceIterators(mms_t llTime, bool bIsJump) {
             m_itNextTempo = static_cast<idx_t>(exponential_upper_bound_right(m_vTempo.begin(), m_vTempo.end(), llTime, m_vTempo.begin() + m_itNextTempo, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vTempo.begin());
             ExtendFirstMetaEventToFirstNote(m_itNextTempo, m_vTempo);
             if (itCurTempo != m_itNextTempo) ApplyCurrentTempo();
+            
             const idx_t itCurSignature = m_itNextSignature;
             m_itNextSignature = static_cast<idx_t>(exponential_upper_bound_right(m_vSignature.begin(), m_vSignature.end(), llTime, m_vSignature.begin() + m_itNextSignature, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vSignature.begin());
             ExtendFirstMetaEventToFirstNote(m_itNextSignature, m_vSignature);
             if (itCurSignature != m_itNextSignature) ApplyCurrentSignature();
+            
             const idx_t itCurMarker = m_itNextMarker;
             m_itNextMarker = static_cast<idx_t>(exponential_upper_bound_right(m_vMarkers.begin(), m_vMarkers.end(), llTime, m_vMarkers.begin() + m_itNextMarker, [&](mms_t target, idx_t index) { return target < m_vMetaEvents[index]->GetAbsMicroSec(); }) - m_vMarkers.begin());
             ExtendFirstMetaEventToFirstNote(m_itNextMarker, m_vMarkers);
             if (itCurMarker != m_itNextMarker) ApplyCurrentMarker();
+            
             for (; m_itNextColor < static_cast<idx_t>(m_vColors.size()) && m_vMetaEvents[m_vColors[m_itNextColor]]->GetAbsMicroSec() <= llTime; ++m_itNextColor) ApplyColor(m_vMetaEvents[m_vColors[m_itNextColor]]);
+            
             for (; m_itNextSysEx < static_cast<idx_t>(m_vSysExEvents.size()) && m_vSysExEvents[m_itNextSysEx]->GetAbsMicroSec() <= llTime; ++m_itNextSysEx) SendSysEx(m_vSysExEvents[m_itNextSysEx]);
+            
             m_itReplayPosition = static_cast<idx_t>(exponential_upper_bound_right(m_vReplayTable.begin(), m_vReplayTable.end(), llTime, m_vReplayTable.begin() + m_itReplayPosition, [&](mms_t target, idx_t index) { return target < m_vEvents[index]->GetAbsMicroSec(); }) - m_vReplayTable.begin());
+            
             const mms_t llSub1Sec = llTime - S;
             m_iStartPosSub1Sec = static_cast<idx_t>(exponential_upper_bound_right(m_vEvents.begin(), m_vEvents.end(), llSub1Sec, m_vEvents.begin() + m_iStartPosSub1Sec, [&](mms_t target, MIDIChannelEvent* event) { return target < event->GetAbsMicroSec(); }) - m_vEvents.begin());
             m_itReplayPositionSub1Sec = static_cast<idx_t>(exponential_upper_bound_right(m_vReplayTable.begin(), m_vReplayTable.end(), llSub1Sec, m_vReplayTable.begin() + m_itReplayPositionSub1Sec, [&](mms_t target, idx_t index) { return target < m_vEvents[index]->GetAbsMicroSec(); }) - m_vReplayTable.begin());
@@ -2601,6 +2619,27 @@ void MainScreen::RenderStatus(LPRECT prcStatus) {
     }
     if (cControl.bPhigros) {
         RenderStatusLine(cur_line++, StatisticsText25, L"%07.0f", (m_iPassed == m_MIDI.GetInfo().iNoteCount ? 1000000 : floor(static_cast<float>(m_iPassed) / static_cast<float>(m_MIDI.GetInfo().iNoteCount) * 1000000)));
+        if (strnlen(Difficulty, sizeof(Difficulty) / sizeof(Difficulty[0])) >= sizeof(Difficulty) / sizeof(Difficulty[0])) {
+                 if (m_MIDI.GetInfo().iNoteCount < 100000) { strcpy(Difficulty, "EZ Lv.1"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 200000) { strcpy(Difficulty, "EZ Lv.2"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 400000) { strcpy(Difficulty, "EZ Lv.3"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 600000) { strcpy(Difficulty, "EZ Lv.4"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 800000) { strcpy(Difficulty, "EZ Lv.5"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 1000000) { strcpy(Difficulty, "HD Lv.6"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 2000000) { strcpy(Difficulty, "HD Lv.7"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 4000000) { strcpy(Difficulty, "HD Lv.8"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 6000000) { strcpy(Difficulty, "HD Lv.9"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 8000000) { strcpy(Difficulty, "HD Lv.10"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 10000000) { strcpy(Difficulty, "IN Lv.11"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 20000000) { strcpy(Difficulty, "IN Lv.12"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 40000000) { strcpy(Difficulty, "IN Lv.13"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 60000000) { strcpy(Difficulty, "IN Lv.14"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 80000000) { strcpy(Difficulty, "IN Lv.15"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 100000000) { strcpy(Difficulty, "AT Lv.16"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 200000000) { strcpy(Difficulty, "AT Lv.17"); }
+            else if (m_MIDI.GetInfo().iNoteCount < 400000000) { strcpy(Difficulty, "AT Lv.18"); }
+            else { strcpy(Difficulty, "SP Lv.?"); }
+        }
         RenderStatusLine(cur_line++, StatisticsText26, L"%s", Util::Utf8ToWstring(Difficulty).c_str());
         RenderStatusLine(cur_line++, StatisticsText27, L"%s", StatisticsText28 L" ");
         if (m_iPassed == m_MIDI.GetInfo().iNoteCount) {
