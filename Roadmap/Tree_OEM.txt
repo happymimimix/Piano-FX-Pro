@@ -32,7 +32,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¤„Ÿ„Ÿ„ŸWineHQ i386
 „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „¥„Ÿ„Ÿ„ŸWeb
+„    „¥„Ÿ„Ÿ„ŸWeb (Playback only!)
 „    „    „¥„Ÿ„Ÿ„ŸChromium 93+ (WASM)
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¤„Ÿ„Ÿ„ŸInternet Explorer 11 (ActiveX)
