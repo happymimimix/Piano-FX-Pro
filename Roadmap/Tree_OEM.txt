@@ -32,6 +32,11 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¤„Ÿ„Ÿ„ŸWineHQ i386
 „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „¥„Ÿ„Ÿ„ŸWeb
+„    „    „¥„Ÿ„Ÿ„ŸChromium 93+ (WASM)
+„    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „¤„Ÿ„Ÿ„ŸInternet Explorer 11 (ActiveX)
+„    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „¤„Ÿ„Ÿ„ŸWindows
 „        „¥„Ÿ„Ÿ„ŸWin32 amd64
 „        „    „¥„Ÿ„Ÿ„Ÿ10.0.17763
@@ -405,6 +410,19 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „        „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
 „    „    „            „¤„Ÿ„Ÿ„ŸDONE
 „    „    „¥„Ÿ„Ÿ„ŸExisting page 'Audio'
+„    „    „    „¤„Ÿ„Ÿ„ŸAdd '[ ] Only play zero port' to audio
+„    „    „        „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸConfig.h (Structures)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸConfigProcs.cpp (UI logic)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸGameState.cpp (Implementation)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸPianoFromAbove.rc (UI design)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
+„    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸExisting page 'Behavior'
 „    „    „    „¥„Ÿ„Ÿ„ŸAdd 'Mouse wheel scroll skips [____]x more than arrow keys.' to controls
 „    „    „    „    „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
