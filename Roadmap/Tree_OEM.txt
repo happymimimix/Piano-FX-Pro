@@ -18,113 +18,1133 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „¥„Ÿ„Ÿ„Ÿlibwine.so android port
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ arm
-„    „    „    „¥„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10 - Quince Tart
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ11 - Red Velvet Cake
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6 - Marshmallow
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7 -Nougat
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8 - Oreo
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ9 - Pie
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „    „    „¤„Ÿ„Ÿ„ŸWineHQ arm64
-„    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ10 - Quince Tart
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ11 - Red Velvet Cake
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ12 - Red Velvet Cake
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ13 - Tiramisu
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ6 - Marshmallow
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ7 -Nougat
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ8 - Oreo
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¤„Ÿ„Ÿ„Ÿ9 - Pie
+„    „            „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸDialogs
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „            „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „            „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „                „¤„Ÿ„Ÿ„ŸTODO
+„    „¥„Ÿ„Ÿ„ŸInternetExplorer (ActiveX)
+„    „    „¥„Ÿ„Ÿ„ŸActiveX amd64
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ11
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„Ÿ9
+„    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „            „¤„Ÿ„Ÿ„ŸTODO
+„    „    „¤„Ÿ„Ÿ„ŸActiveX i386
+„    „        „¥„Ÿ„Ÿ„Ÿ10
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ11
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ6
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ7
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ8
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¤„Ÿ„Ÿ„Ÿ9
+„    „            „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸDialogs
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „            „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „                „¤„Ÿ„Ÿ„ŸTODO
 „    „¥„Ÿ„Ÿ„ŸLinux (WineGCC ELF)
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ amd64
-„    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ4.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„Ÿ9.0
+„    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „        „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ arm
-„    „    „    „¥„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ4.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ9.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „    „    „¥„Ÿ„Ÿ„ŸWineHQ arm64
-„    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ4.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„Ÿ9.0
+„    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „        „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¤„Ÿ„Ÿ„ŸWineHQ i386
-„    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „¥„Ÿ„Ÿ„ŸWeb (Playback only!)
-„    „    „¥„Ÿ„Ÿ„ŸChromium 93+ (WASM)
-„    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „¤„Ÿ„Ÿ„ŸInternet Explorer 11 (ActiveX)
-„    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „¤„Ÿ„Ÿ„ŸWindows
-„        „¥„Ÿ„Ÿ„ŸWin32 amd64
-„        „    „¥„Ÿ„Ÿ„Ÿ10.0.17763
+„    „        „¥„Ÿ„Ÿ„Ÿ10.0
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ4.0
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ5.0
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ6.0
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ7.0
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¥„Ÿ„Ÿ„Ÿ8.0
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¤„Ÿ„Ÿ„Ÿ9.0
+„    „            „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸDialogs
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „            „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „            „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can winehq emulate conhost.exe
+„    „            „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „                „¤„Ÿ„Ÿ„ŸTODO
+„    „¥„Ÿ„Ÿ„ŸMicrosoftWindows (Native)
+„    „    „¥„Ÿ„Ÿ„ŸWin32 amd64
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0.17763
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0.19041
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0.20348
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0.22000
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0.26100
+„    „    „    „    „¤„Ÿ„Ÿ„ŸDON'T EVER ASK ME AGAIN I WILL NEVER EVER SUPPORT THIS CRAP PLATFORM!
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.2 (One Core API required!)
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.1
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.2
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¤„Ÿ„Ÿ„Ÿ6.4
+„    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „        „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „        „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „        „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „        „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „            „¤„Ÿ„Ÿ„ŸOK
+„    „    „¥„Ÿ„Ÿ„ŸWin32 i386
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0.17763
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0.19041
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.1 (One Core API required!)
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.1
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.2
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸOK
+„    „    „    „¤„Ÿ„Ÿ„Ÿ6.4
+„    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „        „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „        „    „¤„Ÿ„Ÿ„ŸOK
+„    „    „        „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „        „    „¤„Ÿ„Ÿ„ŸTesting needed
+„    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „        „    „¤„Ÿ„Ÿ„ŸFAIL (Will make it work soon...)
+„    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „            „¤„Ÿ„Ÿ„ŸOK
+„    „    „¤„Ÿ„Ÿ„ŸWOA
+„    „        „¥„Ÿ„Ÿ„Ÿ10.0.22000
+„    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „        „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „        „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „        „        „¤„Ÿ„Ÿ„ŸTODO
+„    „        „¤„Ÿ„Ÿ„ŸWOW64
+„    „            „¥„Ÿ„Ÿ„Ÿ10.0.22000
+„    „            „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „            „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „            „        „¤„Ÿ„Ÿ„ŸTODO
+„    „            „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „¤„Ÿ„Ÿ„ŸPaleMoon (NPAPI)
+„        „¥„Ÿ„Ÿ„ŸNPAPI amd64
+„        „    „¥„Ÿ„Ÿ„Ÿ10
+„        „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„        „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 „        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„        „    „        „¤„Ÿ„Ÿ„ŸOK
-„        „    „¥„Ÿ„Ÿ„Ÿ10.0.19041
+„        „    „        „¤„Ÿ„Ÿ„ŸTODO
+„        „    „¥„Ÿ„Ÿ„Ÿ11
+„        „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„        „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 „        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„        „    „        „¤„Ÿ„Ÿ„ŸOK
-„        „    „¥„Ÿ„Ÿ„Ÿ10.0.20348
+„        „    „        „¤„Ÿ„Ÿ„ŸTODO
+„        „    „¥„Ÿ„Ÿ„Ÿ6
+„        „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„        „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 „        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„        „    „        „¤„Ÿ„Ÿ„ŸOK
-„        „    „¥„Ÿ„Ÿ„Ÿ10.0.22000
+„        „    „        „¤„Ÿ„Ÿ„ŸTODO
+„        „    „¥„Ÿ„Ÿ„Ÿ7
+„        „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„        „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 „        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„        „    „        „¤„Ÿ„Ÿ„ŸOK
-„        „    „¥„Ÿ„Ÿ„Ÿ10.0.26100
-„        „    „    „¤„Ÿ„Ÿ„ŸProbably never will
-„        „    „¥„Ÿ„Ÿ„Ÿ5.2
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¥„Ÿ„Ÿ„Ÿ6.0
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¥„Ÿ„Ÿ„Ÿ6.1
+„        „    „        „¤„Ÿ„Ÿ„ŸTODO
+„        „    „¥„Ÿ„Ÿ„Ÿ8
+„        „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„        „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„        „    „    „    „¤„Ÿ„Ÿ„ŸFAIL
+„        „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 „        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„        „    „        „¤„Ÿ„Ÿ„ŸOK
-„        „    „¥„Ÿ„Ÿ„Ÿ6.2
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¤„Ÿ„Ÿ„Ÿ6.4
-„        „        „¤„Ÿ„Ÿ„ŸTesting needed
-„        „¥„Ÿ„Ÿ„ŸWin32 i386
-„        „    „¥„Ÿ„Ÿ„Ÿ10.0.17763
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¥„Ÿ„Ÿ„Ÿ10.0.19041
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¥„Ÿ„Ÿ„Ÿ5.0
-„        „    „    „¤„Ÿ„Ÿ„ŸTODO
-„        „    „¥„Ÿ„Ÿ„Ÿ5.1
-„        „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
-„        „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„        „    „    „    „¤„Ÿ„Ÿ„ŸOK
-„        „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„        „    „    „    „¤„Ÿ„Ÿ„ŸFAIL
-„        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„        „    „        „¤„Ÿ„Ÿ„ŸOK
-„        „    „¥„Ÿ„Ÿ„Ÿ6.0
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¥„Ÿ„Ÿ„Ÿ6.1
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¥„Ÿ„Ÿ„Ÿ6.2
-„        „    „    „¤„Ÿ„Ÿ„ŸTesting needed
-„        „    „¤„Ÿ„Ÿ„Ÿ6.4
-„        „        „¤„Ÿ„Ÿ„ŸTesting needed
-„        „¤„Ÿ„Ÿ„ŸWOA
-„            „¥„Ÿ„Ÿ„Ÿ10.0.22000
-„            „    „¤„Ÿ„Ÿ„ŸTODO
-„            „¤„Ÿ„Ÿ„ŸWOW64
-„                „¥„Ÿ„Ÿ„Ÿ10.0.22000
+„        „    „        „¤„Ÿ„Ÿ„ŸTODO
+„        „    „¤„Ÿ„Ÿ„Ÿ9
+„        „        „¥„Ÿ„Ÿ„ŸCheat engine integration
+„        „        „    „¤„Ÿ„Ÿ„ŸTODO
+„        „        „¥„Ÿ„Ÿ„ŸDialogs
+„        „        „    „¤„Ÿ„Ÿ„ŸTODO
+„        „        „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„        „        „    „¤„Ÿ„Ÿ„ŸTODO
+„        „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„        „        „    „¤„Ÿ„Ÿ„ŸTODO
+„        „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„        „        „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„        „        „¤„Ÿ„Ÿ„ŸToolbars and menus
+„        „            „¤„Ÿ„Ÿ„ŸTODO
+„        „¤„Ÿ„Ÿ„ŸNPAPI i386
+„            „¥„Ÿ„Ÿ„Ÿ10
+„            „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDialogs
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„            „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„            „        „¤„Ÿ„Ÿ„ŸTODO
+„            „¥„Ÿ„Ÿ„Ÿ11
+„            „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDialogs
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„            „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„            „        „¤„Ÿ„Ÿ„ŸTODO
+„            „¥„Ÿ„Ÿ„Ÿ6
+„            „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDialogs
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„            „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„            „        „¤„Ÿ„Ÿ„ŸTODO
+„            „¥„Ÿ„Ÿ„Ÿ7
+„            „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDialogs
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„            „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„            „        „¤„Ÿ„Ÿ„ŸTODO
+„            „¥„Ÿ„Ÿ„Ÿ8
+„            „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDialogs
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO
+„            „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„            „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„            „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„            „        „¤„Ÿ„Ÿ„ŸTODO
+„            „¤„Ÿ„Ÿ„Ÿ9
+„                „¥„Ÿ„Ÿ„ŸCheat engine integration
 „                „    „¤„Ÿ„Ÿ„ŸTODO
-„                „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„                „¥„Ÿ„Ÿ„ŸDialogs
+„                „    „¤„Ÿ„Ÿ„ŸTODO
+„                „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„                „    „¤„Ÿ„Ÿ„ŸTODO
+„                „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„                „    „¤„Ÿ„Ÿ„ŸTODO
+„                „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„                „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„                „¤„Ÿ„Ÿ„ŸToolbars and menus
+„                    „¤„Ÿ„Ÿ„ŸTODO
 „¥„Ÿ„Ÿ„ŸPiano-FX Pro
 „    „¥„Ÿ„Ÿ„Ÿ64bit array index
 „    „    „¥„Ÿ„Ÿ„ŸAllocate 64bit index on heap

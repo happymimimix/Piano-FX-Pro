@@ -18,113 +18,1133 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   ├───libwine.so android port
 │   │   │   └───TODO
 │   │   ├───WineHQ arm
-│   │   │   ├───TODO
+│   │   │   ├───10 - Quince Tart
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───11 - Red Velvet Cake
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───6 - Marshmallow
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───7 -Nougat
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───8 - Oreo
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───9 - Pie
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
 │   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 │   │   └───WineHQ arm64
-│   │       └───TODO
+│   │       ├───10 - Quince Tart
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───11 - Red Velvet Cake
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───12 - Red Velvet Cake
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───13 - Tiramisu
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───6 - Marshmallow
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───7 -Nougat
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───8 - Oreo
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       └───9 - Pie
+│   │           ├───Cheat engine integration
+│   │           │   └───TODO
+│   │           ├───Dialogs
+│   │           │   └───TODO
+│   │           ├───DirectX 11 rendering
+│   │           │   └───TODO
+│   │           ├───FFMPEG framedump
+│   │           │   └───TODO
+│   │           ├───Piano-FX Studio
+│   │           │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │           └───Toolbars and menus
+│   │               └───TODO
+│   ├───InternetExplorer (ActiveX)
+│   │   ├───ActiveX amd64
+│   │   │   ├───10
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───11
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───6
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───7
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───8
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   └───9
+│   │   │       ├───Cheat engine integration
+│   │   │       │   └───TODO
+│   │   │       ├───Dialogs
+│   │   │       │   └───TODO
+│   │   │       ├───DirectX 11 rendering
+│   │   │       │   └───TODO
+│   │   │       ├───FFMPEG framedump
+│   │   │       │   └───TODO
+│   │   │       ├───Piano-FX Studio
+│   │   │       │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │       └───Toolbars and menus
+│   │   │           └───TODO
+│   │   └───ActiveX i386
+│   │       ├───10
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───11
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───6
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───7
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───8
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       └───9
+│   │           ├───Cheat engine integration
+│   │           │   └───TODO
+│   │           ├───Dialogs
+│   │           │   └───TODO
+│   │           ├───DirectX 11 rendering
+│   │           │   └───TODO
+│   │           ├───FFMPEG framedump
+│   │           │   └───TODO
+│   │           ├───Piano-FX Studio
+│   │           │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │           └───Toolbars and menus
+│   │               └───TODO
 │   ├───Linux (WineGCC ELF)
 │   │   ├───WineHQ amd64
-│   │   │   └───TODO
+│   │   │   ├───10.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───4.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───5.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───6.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───7.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───8.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   └───9.0
+│   │   │       ├───Cheat engine integration
+│   │   │       │   └───TODO
+│   │   │       ├───Dialogs
+│   │   │       │   └───TODO
+│   │   │       ├───DirectX 11 rendering
+│   │   │       │   └───TODO
+│   │   │       ├───FFMPEG framedump
+│   │   │       │   └───TODO
+│   │   │       ├───Piano-FX Studio
+│   │   │       │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │       └───Toolbars and menus
+│   │   │           └───TODO
 │   │   ├───WineHQ arm
-│   │   │   ├───TODO
+│   │   │   ├───10.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───4.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───5.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───6.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───7.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───8.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───9.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
 │   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 │   │   ├───WineHQ arm64
-│   │   │   └───TODO
+│   │   │   ├───10.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───4.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───5.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───6.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───7.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   ├───8.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
+│   │   │   └───9.0
+│   │   │       ├───Cheat engine integration
+│   │   │       │   └───TODO
+│   │   │       ├───Dialogs
+│   │   │       │   └───TODO
+│   │   │       ├───DirectX 11 rendering
+│   │   │       │   └───TODO
+│   │   │       ├───FFMPEG framedump
+│   │   │       │   └───TODO
+│   │   │       ├───Piano-FX Studio
+│   │   │       │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │   │       └───Toolbars and menus
+│   │   │           └───TODO
 │   │   └───WineHQ i386
-│   │       └───TODO
-│   ├───Web (Playback only!)
-│   │   ├───Chromium 93+ (WASM)
-│   │   │   └───TODO
-│   │   └───Internet Explorer 11 (ActiveX)
-│   │       └───TODO
-│   └───Windows
-│       ├───Win32 amd64
-│       │   ├───10.0.17763
+│   │       ├───10.0
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───4.0
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───5.0
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───6.0
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───7.0
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       ├───8.0
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       └───9.0
+│   │           ├───Cheat engine integration
+│   │           │   └───TODO
+│   │           ├───Dialogs
+│   │           │   └───TODO
+│   │           ├───DirectX 11 rendering
+│   │           │   └───TODO
+│   │           ├───FFMPEG framedump
+│   │           │   └───TODO
+│   │           ├───Piano-FX Studio
+│   │           │   └───Depends on how accurate can winehq emulate conhost.exe
+│   │           └───Toolbars and menus
+│   │               └───TODO
+│   ├───MicrosoftWindows (Native)
+│   │   ├───Win32 amd64
+│   │   │   ├───10.0.17763
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───OK
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───10.0.19041
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───OK
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───10.0.20348
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───OK
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───10.0.22000
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───OK
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───10.0.26100
+│   │   │   │   └───DON'T EVER ASK ME AGAIN I WILL NEVER EVER SUPPORT THIS CRAP PLATFORM!
+│   │   │   ├───5.2 (One Core API required!)
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───6.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───6.1
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───6.2
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   └───6.4
+│   │   │       ├───Cheat engine integration
+│   │   │       │   └───Testing needed
+│   │   │       ├───Dialogs
+│   │   │       │   └───OK
+│   │   │       ├───DirectX 11 rendering
+│   │   │       │   └───Testing needed
+│   │   │       ├───FFMPEG framedump
+│   │   │       │   └───Testing needed
+│   │   │       ├───Piano-FX Studio
+│   │   │       │   └───FAIL (Will make it work soon...)
+│   │   │       └───Toolbars and menus
+│   │   │           └───OK
+│   │   ├───Win32 i386
+│   │   │   ├───10.0.17763
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───OK
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───10.0.19041
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───OK
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───5.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───FAIL
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───5.1 (One Core API required!)
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───OK
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───OK
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───6.0
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───6.1
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   ├───6.2
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───OK
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───Testing needed
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───FAIL (Will make it work soon...)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───OK
+│   │   │   └───6.4
+│   │   │       ├───Cheat engine integration
+│   │   │       │   └───Testing needed
+│   │   │       ├───Dialogs
+│   │   │       │   └───OK
+│   │   │       ├───DirectX 11 rendering
+│   │   │       │   └───Testing needed
+│   │   │       ├───FFMPEG framedump
+│   │   │       │   └───Testing needed
+│   │   │       ├───Piano-FX Studio
+│   │   │       │   └───FAIL (Will make it work soon...)
+│   │   │       └───Toolbars and menus
+│   │   │           └───OK
+│   │   └───WOA
+│   │       ├───10.0.22000
+│   │       │   ├───Cheat engine integration
+│   │       │   │   └───TODO
+│   │       │   ├───Dialogs
+│   │       │   │   └───TODO
+│   │       │   ├───DirectX 11 rendering
+│   │       │   │   └───TODO
+│   │       │   ├───FFMPEG framedump
+│   │       │   │   └───TODO
+│   │       │   ├───Piano-FX Studio
+│   │       │   │   └───TODO
+│   │       │   └───Toolbars and menus
+│   │       │       └───TODO
+│   │       └───WOW64
+│   │           ├───10.0.22000
+│   │           │   ├───Cheat engine integration
+│   │           │   │   └───TODO
+│   │           │   ├───Dialogs
+│   │           │   │   └───TODO
+│   │           │   ├───DirectX 11 rendering
+│   │           │   │   └───TODO
+│   │           │   ├───FFMPEG framedump
+│   │           │   │   └───TODO
+│   │           │   ├───Piano-FX Studio
+│   │           │   │   └───TODO
+│   │           │   └───Toolbars and menus
+│   │           │       └───TODO
+│   │           └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   └───PaleMoon (NPAPI)
+│       ├───NPAPI amd64
+│       │   ├───10
+│       │   │   ├───Cheat engine integration
+│       │   │   │   └───TODO
 │       │   │   ├───Dialogs
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
 │       │   │   ├───DirectX 11 rendering
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
+│       │   │   ├───FFMPEG framedump
+│       │   │   │   └───TODO
 │       │   │   ├───Piano-FX Studio
-│       │   │   │   └───OK
+│       │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 │       │   │   └───Toolbars and menus
-│       │   │       └───OK
-│       │   ├───10.0.19041
+│       │   │       └───TODO
+│       │   ├───11
+│       │   │   ├───Cheat engine integration
+│       │   │   │   └───TODO
 │       │   │   ├───Dialogs
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
 │       │   │   ├───DirectX 11 rendering
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
+│       │   │   ├───FFMPEG framedump
+│       │   │   │   └───TODO
 │       │   │   ├───Piano-FX Studio
-│       │   │   │   └───OK
+│       │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 │       │   │   └───Toolbars and menus
-│       │   │       └───OK
-│       │   ├───10.0.20348
+│       │   │       └───TODO
+│       │   ├───6
+│       │   │   ├───Cheat engine integration
+│       │   │   │   └───TODO
 │       │   │   ├───Dialogs
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
 │       │   │   ├───DirectX 11 rendering
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
+│       │   │   ├───FFMPEG framedump
+│       │   │   │   └───TODO
 │       │   │   ├───Piano-FX Studio
-│       │   │   │   └───OK
+│       │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 │       │   │   └───Toolbars and menus
-│       │   │       └───OK
-│       │   ├───10.0.22000
+│       │   │       └───TODO
+│       │   ├───7
+│       │   │   ├───Cheat engine integration
+│       │   │   │   └───TODO
 │       │   │   ├───Dialogs
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
 │       │   │   ├───DirectX 11 rendering
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
+│       │   │   ├───FFMPEG framedump
+│       │   │   │   └───TODO
 │       │   │   ├───Piano-FX Studio
-│       │   │   │   └───OK
+│       │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 │       │   │   └───Toolbars and menus
-│       │   │       └───OK
-│       │   ├───10.0.26100
-│       │   │   └───Probably never will
-│       │   ├───5.2
-│       │   │   └───Testing needed
-│       │   ├───6.0
-│       │   │   └───Testing needed
-│       │   ├───6.1
+│       │   │       └───TODO
+│       │   ├───8
+│       │   │   ├───Cheat engine integration
+│       │   │   │   └───TODO
 │       │   │   ├───Dialogs
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
 │       │   │   ├───DirectX 11 rendering
-│       │   │   │   └───OK
+│       │   │   │   └───TODO
+│       │   │   ├───FFMPEG framedump
+│       │   │   │   └───TODO
 │       │   │   ├───Piano-FX Studio
-│       │   │   │   └───FAIL
+│       │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 │       │   │   └───Toolbars and menus
-│       │   │       └───OK
-│       │   ├───6.2
-│       │   │   └───Testing needed
-│       │   └───6.4
-│       │       └───Testing needed
-│       ├───Win32 i386
-│       │   ├───10.0.17763
-│       │   │   └───Testing needed
-│       │   ├───10.0.19041
-│       │   │   └───Testing needed
-│       │   ├───5.0
-│       │   │   └───TODO
-│       │   ├───5.1
-│       │   │   ├───Dialogs
-│       │   │   │   └───OK
-│       │   │   ├───DirectX 11 rendering
-│       │   │   │   └───OK
-│       │   │   ├───Piano-FX Studio
-│       │   │   │   └───FAIL
-│       │   │   └───Toolbars and menus
-│       │   │       └───OK
-│       │   ├───6.0
-│       │   │   └───Testing needed
-│       │   ├───6.1
-│       │   │   └───Testing needed
-│       │   ├───6.2
-│       │   │   └───Testing needed
-│       │   └───6.4
-│       │       └───Testing needed
-│       └───WOA
-│           ├───10.0.22000
-│           │   └───TODO
-│           └───WOW64
-│               ├───10.0.22000
+│       │   │       └───TODO
+│       │   └───9
+│       │       ├───Cheat engine integration
+│       │       │   └───TODO
+│       │       ├───Dialogs
+│       │       │   └───TODO
+│       │       ├───DirectX 11 rendering
+│       │       │   └───TODO
+│       │       ├───FFMPEG framedump
+│       │       │   └───TODO
+│       │       ├───Piano-FX Studio
+│       │       │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│       │       └───Toolbars and menus
+│       │           └───TODO
+│       └───NPAPI i386
+│           ├───10
+│           │   ├───Cheat engine integration
+│           │   │   └───TODO
+│           │   ├───Dialogs
+│           │   │   └───TODO
+│           │   ├───DirectX 11 rendering
+│           │   │   └───TODO
+│           │   ├───FFMPEG framedump
+│           │   │   └───TODO
+│           │   ├───Piano-FX Studio
+│           │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│           │   └───Toolbars and menus
+│           │       └───TODO
+│           ├───11
+│           │   ├───Cheat engine integration
+│           │   │   └───TODO
+│           │   ├───Dialogs
+│           │   │   └───TODO
+│           │   ├───DirectX 11 rendering
+│           │   │   └───TODO
+│           │   ├───FFMPEG framedump
+│           │   │   └───TODO
+│           │   ├───Piano-FX Studio
+│           │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│           │   └───Toolbars and menus
+│           │       └───TODO
+│           ├───6
+│           │   ├───Cheat engine integration
+│           │   │   └───TODO
+│           │   ├───Dialogs
+│           │   │   └───TODO
+│           │   ├───DirectX 11 rendering
+│           │   │   └───TODO
+│           │   ├───FFMPEG framedump
+│           │   │   └───TODO
+│           │   ├───Piano-FX Studio
+│           │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│           │   └───Toolbars and menus
+│           │       └───TODO
+│           ├───7
+│           │   ├───Cheat engine integration
+│           │   │   └───TODO
+│           │   ├───Dialogs
+│           │   │   └───TODO
+│           │   ├───DirectX 11 rendering
+│           │   │   └───TODO
+│           │   ├───FFMPEG framedump
+│           │   │   └───TODO
+│           │   ├───Piano-FX Studio
+│           │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│           │   └───Toolbars and menus
+│           │       └───TODO
+│           ├───8
+│           │   ├───Cheat engine integration
+│           │   │   └───TODO
+│           │   ├───Dialogs
+│           │   │   └───TODO
+│           │   ├───DirectX 11 rendering
+│           │   │   └───TODO
+│           │   ├───FFMPEG framedump
+│           │   │   └───TODO
+│           │   ├───Piano-FX Studio
+│           │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│           │   └───Toolbars and menus
+│           │       └───TODO
+│           └───9
+│               ├───Cheat engine integration
 │               │   └───TODO
-│               └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│               ├───Dialogs
+│               │   └───TODO
+│               ├───DirectX 11 rendering
+│               │   └───TODO
+│               ├───FFMPEG framedump
+│               │   └───TODO
+│               ├───Piano-FX Studio
+│               │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│               └───Toolbars and menus
+│                   └───TODO
 ├───Piano-FX Pro
 │   ├───64bit array index
 │   │   ├───Allocate 64bit index on heap
