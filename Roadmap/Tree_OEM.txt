@@ -15,7 +15,7 @@ D:\PFX\ROADMAP\CONTENTS
 „        „¤„Ÿ„Ÿ„ŸDONE
 „¥„Ÿ„Ÿ„ŸMake PFX cross platform with Wine
 „    „¥„Ÿ„Ÿ„ŸAndroid (WineGCC ELF)
-„    „    „¥„Ÿ„Ÿ„Ÿlibwine.so android port
+„    „    „¥„Ÿ„Ÿ„ŸPort wine to android
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWine arm
 „    „    „    „¥„Ÿ„Ÿ„Ÿ10 - Quince Tart
@@ -1805,6 +1805,19 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWindows ActiveX arm
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¥„Ÿ„Ÿ„Ÿ11
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
@@ -1820,6 +1833,19 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „    „    „¥„Ÿ„Ÿ„ŸWindows ActiveX arm64
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¤„Ÿ„Ÿ„Ÿ11
 „    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
@@ -3692,7 +3718,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „            „    „¤„Ÿ„Ÿ„ŸTODO
 „    „            „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „                „¤„Ÿ„Ÿ„ŸTODO
-„    „¥„Ÿ„Ÿ„ŸNeanara (NPAPI)
+„    „¥„Ÿ„Ÿ„ŸNaenara (NPAPI)
 „    „    „¤„Ÿ„Ÿ„ŸLinux NPAPI i386 (WineGCC SO)
 „    „        „¥„Ÿ„Ÿ„Ÿ0.19
 „    „        „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -4989,6 +5015,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „        „¤„Ÿ„Ÿ„ŸSeparate skipped event catchup routine from jumpto
 „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „¥„Ÿ„Ÿ„ŸNew accessviolation-based LZMA stream decompressor
+„    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „¥„Ÿ„Ÿ„ŸNew git-based about screen
 „    „    „¥„Ÿ„Ÿ„ŸParse commit
 „    „    „    „¤„Ÿ„Ÿ„ŸTODO

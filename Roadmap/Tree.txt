@@ -15,7 +15,7 @@ D:\PFX\ROADMAP\CONTENTS
 │       └───DONE
 ├───Make PFX cross platform with Wine
 │   ├───Android (WineGCC ELF)
-│   │   ├───libwine.so android port
+│   │   ├───Port wine to android
 │   │   │   └───TODO
 │   │   ├───Wine arm
 │   │   │   ├───10 - Quince Tart
@@ -1805,6 +1805,19 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │       └───Toolbars and menus
 │   │   │           └───TODO
 │   │   ├───Windows ActiveX arm
+│   │   │   ├───10
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
 │   │   │   ├───11
 │   │   │   │   ├───Cheat engine integration
 │   │   │   │   │   └───TODO
@@ -1820,6 +1833,19 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │       └───TODO
 │   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 │   │   ├───Windows ActiveX arm64
+│   │   │   ├───10
+│   │   │   │   ├───Cheat engine integration
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Dialogs
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───DirectX 11 rendering
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───FFMPEG framedump
+│   │   │   │   │   └───TODO
+│   │   │   │   ├───Piano-FX Studio
+│   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+│   │   │   │   └───Toolbars and menus
+│   │   │   │       └───TODO
 │   │   │   └───11
 │   │   │       ├───Cheat engine integration
 │   │   │       │   └───TODO
@@ -3692,7 +3718,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │           │   └───TODO
 │   │           └───Toolbars and menus
 │   │               └───TODO
-│   ├───Neanara (NPAPI)
+│   ├───Naenara (NPAPI)
 │   │   └───Linux NPAPI i386 (WineGCC SO)
 │   │       ├───0.19
 │   │       │   ├───Cheat engine integration
@@ -4989,6 +5015,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │       └───Separate skipped event catchup routine from jumpto
 │   │           └───TODO
 │   ├───New accessviolation-based LZMA stream decompressor
+│   │   └───TODO
 │   ├───New git-based about screen
 │   │   ├───Parse commit
 │   │   │   └───TODO
