@@ -5243,7 +5243,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │       └───Resource.h (ID definition)
 │   │   │           └───DONE
 │   │   ├───Existing page 'Audio'
-│   │   │   └───Add '[ ] Only send port 0' to audio
+│   │   │   └───Add '[ ] Only send events from port 0' to audio
 │   │   │       ├───Config.cpp (Load & store)
 │   │   │       │   └───TODO
 │   │   │       ├───Config.h (Structures)
