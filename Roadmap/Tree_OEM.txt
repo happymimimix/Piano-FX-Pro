@@ -5213,7 +5213,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „        „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
 „    „    „            „¤„Ÿ„Ÿ„ŸDONE
 „    „    „¥„Ÿ„Ÿ„ŸExisting page 'Audio'
-„    „    „    „¤„Ÿ„Ÿ„ŸAdd '[ ] Only play zero port' to audio
+„    „    „    „¤„Ÿ„Ÿ„ŸAdd '[ ] Only send port 0' to audio
 „    „    „        „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸConfig.h (Structures)
