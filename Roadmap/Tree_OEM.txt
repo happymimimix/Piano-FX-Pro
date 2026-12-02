@@ -1357,7 +1357,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „                „¤„Ÿ„Ÿ„ŸTODO
 „    „¥„Ÿ„Ÿ„ŸInternetExplorer (ActiveX)
 „    „    „¥„Ÿ„Ÿ„ŸLinux ActiveX amd64 (WineGecko DLL)
-„    „    „    „¥„Ÿ„Ÿ„Ÿ10
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1367,10 +1367,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ11
+„    „    „    „¥„Ÿ„Ÿ„Ÿ4.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1380,10 +1380,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ6
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1393,10 +1393,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ7
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1406,10 +1406,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ8
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1419,10 +1419,23 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„Ÿ9
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„Ÿ9.0
 „    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸDialogs
@@ -1432,11 +1445,11 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸLinux ActiveX arm (WineGecko DLL)
-„    „    „    „¥„Ÿ„Ÿ„Ÿ10
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1446,10 +1459,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ11
+„    „    „    „¥„Ÿ„Ÿ„Ÿ4.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1459,10 +1472,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ6
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1472,10 +1485,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ7
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1485,10 +1498,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ8
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1498,10 +1511,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ9
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1511,12 +1524,25 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¥„Ÿ„Ÿ„Ÿ9.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „    „    „¥„Ÿ„Ÿ„ŸLinux ActiveX arm64 (WineGecko DLL)
-„    „    „    „¥„Ÿ„Ÿ„Ÿ10
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1526,10 +1552,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ11
+„    „    „    „¥„Ÿ„Ÿ„Ÿ4.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1539,10 +1565,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ6
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1552,10 +1578,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ7
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1565,10 +1591,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ8
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1578,10 +1604,23 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„Ÿ9
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„Ÿ9.0
 „    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸDialogs
@@ -1591,11 +1630,11 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸLinux ActiveX i386 (WineGecko DLL)
-„    „    „    „¥„Ÿ„Ÿ„Ÿ10
+„    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1605,10 +1644,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ11
+„    „    „    „¥„Ÿ„Ÿ„Ÿ4.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1618,10 +1657,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ6
+„    „    „    „¥„Ÿ„Ÿ„Ÿ5.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1631,10 +1670,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ7
+„    „    „    „¥„Ÿ„Ÿ„Ÿ6.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1644,10 +1683,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ8
+„    „    „    „¥„Ÿ„Ÿ„Ÿ7.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1657,10 +1696,23 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„Ÿ9
+„    „    „    „¥„Ÿ„Ÿ„Ÿ8.0
+„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
+„    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
+„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
+„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
+„    „    „    „¤„Ÿ„Ÿ„Ÿ9.0
 „    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸDialogs
@@ -1670,7 +1722,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „        „¥„Ÿ„Ÿ„ŸFFMPEG framedump
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „        „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
+„    „    „        „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWindows ActiveX amd64
@@ -1753,72 +1805,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „        „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „            „¤„Ÿ„Ÿ„ŸTODO
 „    „    „¥„Ÿ„Ÿ„ŸWindows ActiveX arm
-„    „    „    „¥„Ÿ„Ÿ„Ÿ10
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¥„Ÿ„Ÿ„Ÿ11
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ6
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ7
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ8
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ9
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
@@ -1833,72 +1820,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
 „    „    „¥„Ÿ„Ÿ„ŸWindows ActiveX arm64
-„    „    „    „¥„Ÿ„Ÿ„Ÿ10
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ11
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ6
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ7
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¥„Ÿ„Ÿ„Ÿ8
-„    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDialogs
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸDirectX 11 rendering
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸFFMPEG framedump
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „    „¥„Ÿ„Ÿ„ŸPiano-FX Studio
-„    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
-„    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
-„    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„Ÿ9
+„    „    „    „¤„Ÿ„Ÿ„Ÿ11
 „    „    „        „¥„Ÿ„Ÿ„ŸCheat engine integration
 „    „    „        „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „        „¥„Ÿ„Ÿ„ŸDialogs
