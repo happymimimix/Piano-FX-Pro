@@ -9,6 +9,10 @@ D:\PFX\ROADMAP\CONTENTS
 │   │       └───DONE
 │   ├───Finally get rid of the fucking imgui and freetype bloat!
 │   │   └───DONE
+│   ├───GDI text
+│   │   └───DONE
+│   ├───Kill imgui
+│   │   └───DONE
 │   ├───New 1000x more lightweight GDI-based text renderer
 │   │   └───DONE
 │   └───Windows 7 support
@@ -108,7 +112,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───Depends on how accurate can wine simulate conhost.exe
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   └───Wine arm64
 │   │       ├───10 - Quince Tart
 │   │       │   ├───APK packaging
@@ -519,7 +523,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───Depends on how accurate can wine simulate conhost.exe
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   ├───Linux NPAPI arm64 (WineGCC SO)
 │   │   │   ├───0.19
 │   │   │   │   ├───Cheat engine integration
@@ -1096,7 +1100,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───TODO
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   ├───Windows NPAPI arm64
 │   │   │   ├───0.19
 │   │   │   │   ├───Cheat engine integration
@@ -1570,7 +1574,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───Depends on how accurate can wine simulate conhost.exe
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   ├───Linux ActiveX arm64 (WineGecko DLL)
 │   │   │   ├───10.0
 │   │   │   │   ├───Cheat engine integration
@@ -1861,7 +1865,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───TODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   ├───Windows ActiveX arm64
 │   │   │   ├───10
 │   │   │   │   ├───Cheat engine integration
@@ -2153,7 +2157,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───Depends on how accurate can wine simulate conhost.exe
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   ├───Wine arm64
 │   │   │   ├───10.0
 │   │   │   │   ├───Cheat engine integration
@@ -2592,7 +2596,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │           │   │   └───TODO
 │   │           │   └───Toolbars and menus
 │   │           │       └───TODO
-│   │           └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │           └───Critical ARM32 Signature Warning
 │   ├───MozillaFirefox (NPAPI)
 │   │   ├───Linux NPAPI amd64 (WineGCC SO)
 │   │   │   ├───0.19
@@ -2882,7 +2886,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───Depends on how accurate can wine simulate conhost.exe
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   ├───Linux NPAPI arm64 (WineGCC SO)
 │   │   │   ├───0.19
 │   │   │   │   ├───Cheat engine integration
@@ -3459,7 +3463,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───TODO
 │   │   │   │   └───Toolbars and menus
 │   │   │   │       └───TODO
-│   │   │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│   │   │   └───Critical ARM32 Signature Warning
 │   │   ├───Windows NPAPI arm64
 │   │   │   ├───0.19
 │   │   │   │   ├───Cheat engine integration
@@ -4091,7 +4095,7 @@ D:\PFX\ROADMAP\CONTENTS
 │       │   │   │   └───Depends on how accurate can wine simulate conhost.exe
 │       │   │   └───Toolbars and menus
 │       │   │       └───TODO
-│       │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│       │   └───Critical ARM32 Signature Warning
 │       ├───Linux NPAPI arm64 (WineGCC SO)
 │       │   ├───0.19
 │       │   │   ├───Cheat engine integration
@@ -4668,7 +4672,7 @@ D:\PFX\ROADMAP\CONTENTS
 │       │   │   │   └───TODO
 │       │   │   └───Toolbars and menus
 │       │   │       └───TODO
-│       │   └───WARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+│       │   └───Critical ARM32 Signature Warning
 │       ├───Windows NPAPI arm64
 │       │   ├───0.19
 │       │   │   ├───Cheat engine integration
@@ -4972,7 +4976,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   └───TODO
 │   ├───Bitset based state tracking
 │   │   └───DONE
-│   ├───DeltaQPC based timer with support for toggling manual timer toggle anywhere
+│   ├───DeltaQPC timer
 │   │   └───TODO
 │   ├───Dump played events
 │   │   ├───Basic SMF0 writer
@@ -5081,25 +5085,13 @@ D:\PFX\ROADMAP\CONTENTS
 │   │           ├───Data[0]
 │   │           │   └───Always 0x00
 │   │           ├───Data[1]
-│   │           │   └───Always 0x0F
+│   │           │   └───Always 0xF0
 │   │           ├───Data[2]
-│   │           │   ├───High4Bits
-│   │           │   │   ├───Camera 0x10
-│   │           │   │   ├───Config 0x50
-│   │           │   │   ├───Playback 0x20
-│   │           │   │   ├───Render 0x40
-│   │           │   │   └───Statistics 0x30
-│   │           │   └───Low4Bits
-│   │           │       ├───Camera 0x10
-│   │           │       │   ├───EndKey 0x15
-│   │           │       │   ├───OffsetX 0x11
-│   │           │       │   ├───OffsetY 0x12
-│   │           │       │   ├───StartKey 0x14
-│   │           │       │   └───Zoom 0x13
-│   │           │       ├───Config 0x50
-│   │           │       ├───Playback 0x20
-│   │           │       ├───Render 0x40
-│   │           │       └───Statistics 0x30
+│   │           │   └───High byte of folded CRC32 command hash
+│   │           ├───Data[3]
+│   │           │   └───Low byte of folded CRC32 command hash
+│   │           ├───Data[4~7]
+│   │           │   └───Command parameter in LE
 │   │           ├───EventID 0x0B
 │   │           └───Size 8
 │   ├───New note counter
@@ -5153,7 +5145,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   │   └───DONE
 │   │   │   │   │   └───Resource.h (ID definition)
 │   │   │   │   │       └───DONE
-│   │   │   │   ├───Add '[ ] Full screen capture' to controls (Next to video output)
+│   │   │   │   ├───Add '[ ] Full screen capture' to controls
 │   │   │   │   │   ├───Config.cpp (Load & store)
 │   │   │   │   │   │   └───DONE
 │   │   │   │   │   ├───Config.h (Structures)
@@ -5179,7 +5171,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   │   └───DONE
 │   │   │   │   │   └───Resource.h (ID definition)
 │   │   │   │   │       └───DONE
-│   │   │   │   ├───Add '[ ] Use SMPTE' to this new page (Disable precise timestamp when this one is checked)
+│   │   │   │   ├───Add '[ ] Use SMPTE' to this new page
 │   │   │   │   │   ├───Config.cpp (Load & store)
 │   │   │   │   │   │   └───DONE
 │   │   │   │   │   ├───Config.h (Structures)
@@ -5296,7 +5288,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───DONE
 │   │   │   │   └───Resource.h (ID definition)
 │   │   │   │       └───DONE
-│   │   │   ├───Add '[x] Auto Play (Not implemented and probably never will)' to controls and make it checked and disabled forever
+│   │   │   ├───Add '[x] Auto Play (Not implemented and probably never will)' to controls
 │   │   │   │   ├───Config.cpp (Load & store)
 │   │   │   │   │   └───DONE
 │   │   │   │   ├───Config.h (Structures)
@@ -5335,7 +5327,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───DONE
 │   │   │   │   └───Resource.h (ID definition)
 │   │   │   │       └───DONE
-│   │   │   └───Replace '[ ] Piano override' with a new 'Instrument override [____]' drop down (Format '[000] Acoustic Grand Piano' or 'Disabled')
+│   │   │   └───Replace '[ ] Piano override' with a new 'Instrument override [____]' drop down
 │   │   │       ├───Config.cpp (Load & store)
 │   │   │       │   └───DONE
 │   │   │       ├───Config.h (Structures)
@@ -5414,7 +5406,7 @@ D:\PFX\ROADMAP\CONTENTS
 │   │   │   │   │   └───DONE
 │   │   │   │   └───Resource.h (ID definition)
 │   │   │   │       └───TODO
-│   │   │   └───Change 'Marker encoding' to 'Text code page' (Marker text is no longer the only consumer ever since I added the track name display!)
+│   │   │   └───Change 'Marker encoding' to 'Text code page'
 │   │   │       ├───Config.cpp (Load & store)
 │   │   │       │   └───DONE
 │   │   │       ├───Config.h (Structures)

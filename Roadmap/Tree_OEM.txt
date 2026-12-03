@@ -9,6 +9,10 @@ D:\PFX\ROADMAP\CONTENTS
 „    „        „¤„Ÿ„Ÿ„ŸDONE
 „    „¥„Ÿ„Ÿ„ŸFinally get rid of the fucking imgui and freetype bloat!
 „    „    „¤„Ÿ„Ÿ„ŸDONE
+„    „¥„Ÿ„Ÿ„ŸGDI text
+„    „    „¤„Ÿ„Ÿ„ŸDONE
+„    „¥„Ÿ„Ÿ„ŸKill imgui
+„    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „¥„Ÿ„Ÿ„ŸNew 1000x more lightweight GDI-based text renderer
 „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „¤„Ÿ„Ÿ„ŸWindows 7 support
@@ -108,7 +112,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¤„Ÿ„Ÿ„ŸWine arm64
 „    „        „¥„Ÿ„Ÿ„Ÿ10 - Quince Tart
 „    „        „    „¥„Ÿ„Ÿ„ŸAPK packaging
@@ -519,7 +523,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¥„Ÿ„Ÿ„ŸLinux NPAPI arm64 (WineGCC SO)
 „    „    „    „¥„Ÿ„Ÿ„Ÿ0.19
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -1096,7 +1100,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¥„Ÿ„Ÿ„ŸWindows NPAPI arm64
 „    „    „    „¥„Ÿ„Ÿ„Ÿ0.19
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -1570,7 +1574,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¥„Ÿ„Ÿ„ŸLinux ActiveX arm64 (WineGecko DLL)
 „    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -1861,7 +1865,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO (Since ActiveX is native unsandboxed machine code this is actually doable!)
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¥„Ÿ„Ÿ„ŸWindows ActiveX arm64
 „    „    „    „¥„Ÿ„Ÿ„Ÿ10
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -2153,7 +2157,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¥„Ÿ„Ÿ„ŸWine arm64
 „    „    „    „¥„Ÿ„Ÿ„Ÿ10.0
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -2592,7 +2596,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „            „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „            „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „            „        „¤„Ÿ„Ÿ„ŸTODO
-„    „            „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „            „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „¥„Ÿ„Ÿ„ŸMozillaFirefox (NPAPI)
 „    „    „¥„Ÿ„Ÿ„ŸLinux NPAPI amd64 (WineGCC SO)
 „    „    „    „¥„Ÿ„Ÿ„Ÿ0.19
@@ -2882,7 +2886,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¥„Ÿ„Ÿ„ŸLinux NPAPI arm64 (WineGCC SO)
 „    „    „    „¥„Ÿ„Ÿ„Ÿ0.19
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -3459,7 +3463,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „    „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„    „    „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „    „    „¥„Ÿ„Ÿ„ŸWindows NPAPI arm64
 „    „    „    „¥„Ÿ„Ÿ„Ÿ0.19
 „    „    „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -4091,7 +4095,7 @@ D:\PFX\ROADMAP\CONTENTS
 „        „    „    „    „¤„Ÿ„Ÿ„ŸDepends on how accurate can wine simulate conhost.exe
 „        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „        „    „        „¤„Ÿ„Ÿ„ŸTODO
-„        „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„        „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „        „¥„Ÿ„Ÿ„ŸLinux NPAPI arm64 (WineGCC SO)
 „        „    „¥„Ÿ„Ÿ„Ÿ0.19
 „        „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -4668,7 +4672,7 @@ D:\PFX\ROADMAP\CONTENTS
 „        „    „    „    „¤„Ÿ„Ÿ„ŸTODO
 „        „    „    „¤„Ÿ„Ÿ„ŸToolbars and menus
 „        „    „        „¤„Ÿ„Ÿ„ŸTODO
-„        „    „¤„Ÿ„Ÿ„ŸWARNING - 32-bit ARM builds are now at serious risk of losing the ability to produce officially signed SMF3 files!
+„        „    „¤„Ÿ„Ÿ„ŸCritical ARM32 Signature Warning
 „        „¥„Ÿ„Ÿ„ŸWindows NPAPI arm64
 „        „    „¥„Ÿ„Ÿ„Ÿ0.19
 „        „    „    „¥„Ÿ„Ÿ„ŸCheat engine integration
@@ -4972,7 +4976,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „¥„Ÿ„Ÿ„ŸBitset based state tracking
 „    „    „¤„Ÿ„Ÿ„ŸDONE
-„    „¥„Ÿ„Ÿ„ŸDeltaQPC based timer with support for toggling manual timer toggle anywhere
+„    „¥„Ÿ„Ÿ„ŸDeltaQPC timer
 „    „    „¤„Ÿ„Ÿ„ŸTODO
 „    „¥„Ÿ„Ÿ„ŸDump played events
 „    „    „¥„Ÿ„Ÿ„ŸBasic SMF0 writer
@@ -5081,25 +5085,13 @@ D:\PFX\ROADMAP\CONTENTS
 „    „            „¥„Ÿ„Ÿ„ŸData[0]
 „    „            „    „¤„Ÿ„Ÿ„ŸAlways 0x00
 „    „            „¥„Ÿ„Ÿ„ŸData[1]
-„    „            „    „¤„Ÿ„Ÿ„ŸAlways 0x0F
+„    „            „    „¤„Ÿ„Ÿ„ŸAlways 0xF0
 „    „            „¥„Ÿ„Ÿ„ŸData[2]
-„    „            „    „¥„Ÿ„Ÿ„ŸHigh4Bits
-„    „            „    „    „¥„Ÿ„Ÿ„ŸCamera 0x10
-„    „            „    „    „¥„Ÿ„Ÿ„ŸConfig 0x50
-„    „            „    „    „¥„Ÿ„Ÿ„ŸPlayback 0x20
-„    „            „    „    „¥„Ÿ„Ÿ„ŸRender 0x40
-„    „            „    „    „¤„Ÿ„Ÿ„ŸStatistics 0x30
-„    „            „    „¤„Ÿ„Ÿ„ŸLow4Bits
-„    „            „        „¥„Ÿ„Ÿ„ŸCamera 0x10
-„    „            „        „    „¥„Ÿ„Ÿ„ŸEndKey 0x15
-„    „            „        „    „¥„Ÿ„Ÿ„ŸOffsetX 0x11
-„    „            „        „    „¥„Ÿ„Ÿ„ŸOffsetY 0x12
-„    „            „        „    „¥„Ÿ„Ÿ„ŸStartKey 0x14
-„    „            „        „    „¤„Ÿ„Ÿ„ŸZoom 0x13
-„    „            „        „¥„Ÿ„Ÿ„ŸConfig 0x50
-„    „            „        „¥„Ÿ„Ÿ„ŸPlayback 0x20
-„    „            „        „¥„Ÿ„Ÿ„ŸRender 0x40
-„    „            „        „¤„Ÿ„Ÿ„ŸStatistics 0x30
+„    „            „    „¤„Ÿ„Ÿ„ŸHigh byte of folded CRC32 command hash
+„    „            „¥„Ÿ„Ÿ„ŸData[3]
+„    „            „    „¤„Ÿ„Ÿ„ŸLow byte of folded CRC32 command hash
+„    „            „¥„Ÿ„Ÿ„ŸData[4~7]
+„    „            „    „¤„Ÿ„Ÿ„ŸCommand parameter in LE
 „    „            „¥„Ÿ„Ÿ„ŸEventID 0x0B
 „    „            „¤„Ÿ„Ÿ„ŸSize 8
 „    „¥„Ÿ„Ÿ„ŸNew note counter
@@ -5153,7 +5145,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
 „    „    „    „    „        „¤„Ÿ„Ÿ„ŸDONE
-„    „    „    „    „¥„Ÿ„Ÿ„ŸAdd '[ ] Full screen capture' to controls (Next to video output)
+„    „    „    „    „¥„Ÿ„Ÿ„ŸAdd '[ ] Full screen capture' to controls
 „    „    „    „    „    „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
 „    „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „    „¥„Ÿ„Ÿ„ŸConfig.h (Structures)
@@ -5179,7 +5171,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
 „    „    „    „    „        „¤„Ÿ„Ÿ„ŸDONE
-„    „    „    „    „¥„Ÿ„Ÿ„ŸAdd '[ ] Use SMPTE' to this new page (Disable precise timestamp when this one is checked)
+„    „    „    „    „¥„Ÿ„Ÿ„ŸAdd '[ ] Use SMPTE' to this new page
 „    „    „    „    „    „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
 „    „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „    „¥„Ÿ„Ÿ„ŸConfig.h (Structures)
@@ -5296,7 +5288,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
 „    „    „    „        „¤„Ÿ„Ÿ„ŸDONE
-„    „    „    „¥„Ÿ„Ÿ„ŸAdd '[x] Auto Play (Not implemented and probably never will)' to controls and make it checked and disabled forever
+„    „    „    „¥„Ÿ„Ÿ„ŸAdd '[x] Auto Play (Not implemented and probably never will)' to controls
 „    „    „    „    „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „¥„Ÿ„Ÿ„ŸConfig.h (Structures)
@@ -5335,7 +5327,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
 „    „    „    „        „¤„Ÿ„Ÿ„ŸDONE
-„    „    „    „¤„Ÿ„Ÿ„ŸReplace '[ ] Piano override' with a new 'Instrument override [____]' drop down (Format '[000] Acoustic Grand Piano' or 'Disabled')
+„    „    „    „¤„Ÿ„Ÿ„ŸReplace '[ ] Piano override' with a new 'Instrument override [____]' drop down
 „    „    „        „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
 „    „    „        „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „        „¥„Ÿ„Ÿ„ŸConfig.h (Structures)
@@ -5414,7 +5406,7 @@ D:\PFX\ROADMAP\CONTENTS
 „    „    „    „    „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „    „    „¤„Ÿ„Ÿ„ŸResource.h (ID definition)
 „    „    „    „        „¤„Ÿ„Ÿ„ŸTODO
-„    „    „    „¤„Ÿ„Ÿ„ŸChange 'Marker encoding' to 'Text code page' (Marker text is no longer the only consumer ever since I added the track name display!)
+„    „    „    „¤„Ÿ„Ÿ„ŸChange 'Marker encoding' to 'Text code page'
 „    „    „        „¥„Ÿ„Ÿ„ŸConfig.cpp (Load & store)
 „    „    „        „    „¤„Ÿ„Ÿ„ŸDONE
 „    „    „        „¥„Ÿ„Ÿ„ŸConfig.h (Structures)
