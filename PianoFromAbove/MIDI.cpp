@@ -1206,7 +1206,7 @@ fileln_t MIDIEvent::MakeNextEvent(MIDI& midi, const unsigned char* pcData, filel
     MIDIEvent* pPrevEvent = *pOutEvent;
     // Parse and check DT
     mtk_t iDT = 0;
-    fileln_t iTotal = MIDI::ParseVarNum(pcData, iMaxSize, reinterpret_cast<uint32_t*>(&iDT));
+    fileln_t iTotal = MIDI::ParseVarNum(pcData, iMaxSize, reinterpret_cast<uint64_t*>(&iDT));
     if (iTotal == 0 || iMaxSize - iTotal < 1) return 0;
     // Parse and decode event code
     msg_t iEventCode = pcData[iTotal];
@@ -1297,17 +1297,44 @@ fileln_t MIDISysExEvent::ParseEvent(const unsigned char* pcData, fileln_t iMaxSi
 //-----------------------------------------------------------------------------
 
 //Parse a variable length number from MIDI data
-fileln_t MIDI::ParseVarNum(const unsigned char* pcData, fileln_t iMaxSize, uint32_t* piOut)
+fileln_t MIDI::ParseVarNum(const unsigned char* pcData, fileln_t iMaxSize, uint64_t* piOut)
 {
     if (!pcData || !piOut || iMaxSize <= 0) return 0;
-    uint8_t TargetLength = static_cast<uint8_t>(min(iMaxSize, sizeof(msgln_t)));
+    fileln_t TargetLength = min(iMaxSize, 8);
     *piOut = 0;
     uint8_t Byte = 0;
     while (Byte < TargetLength) {
         *piOut = (*piOut << 7) | (pcData[Byte] & 0x7F);
-        if (!(pcData[Byte] & 0x80)) return ++Byte; else ++Byte;
+        if (!(pcData[Byte++] & 0x80)) return Byte;
+	}
+    // SQLite-Style 9-Bytes VarInt, because why not?
+    if (Byte < iMaxSize) {
+        *piOut = (*piOut << 8) | pcData[Byte++];
+        return Byte;
     }
-    return Byte;
+    return 0;
+}
+
+//Encode a variable length number
+fileln_t MIDI::MakeVarNum(uint64_t iData, unsigned char** ppcOut)
+{
+	if (!ppcOut) return 0;
+	unsigned char* pcMaxBuffer = new unsigned char[9];
+	uint8_t TargetLength = 8;
+	uint8_t Byte = 0;
+    uint8_t& iDataMSB = reinterpret_cast<unsigned char*>(&iData)[7];
+    while (!(TargetLength == 8 ? iDataMSB : (iDataMSB >> 1))  && TargetLength) 
+        iData <<= TargetLength-- == 8 ? 8 : 7;
+	while (Byte < TargetLength) {
+		pcMaxBuffer[Byte++] = (iDataMSB >> 1) | 0x80;
+		iData <<= 7;
+	}
+    pcMaxBuffer[Byte++] = TargetLength == 8 ? iDataMSB : (iDataMSB >> 1);
+    // Prepare for output
+	*ppcOut = new unsigned char[Byte];
+    memcpy(*ppcOut, pcMaxBuffer, Byte);
+	delete[] pcMaxBuffer;
+	return Byte;
 }
 
 //Parse 32 bits of data. Big Endian.

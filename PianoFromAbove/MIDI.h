@@ -141,7 +141,8 @@ public:
     }
 
     //Generally usefull static parsing functions
-    static fileln_t ParseVarNum(const unsigned char* pcData, fileln_t iMaxSize, uint32_t* piOut);
+    static fileln_t ParseVarNum(const unsigned char* pcData, fileln_t iMaxSize, uint64_t* piOut);
+    static fileln_t MakeVarNum(uint64_t iData, unsigned char** ppcOut);
     static fileln_t Parse32Bit(const unsigned char* pcData, fileln_t iMaxSize, uint32_t* piOut);
     static fileln_t Parse24Bit(const unsigned char* pcData, fileln_t iMaxSize, uint32_t* piOut);
     static fileln_t Parse16Bit(const unsigned char* pcData, fileln_t iMaxSize, uint16_t* piOut);

@@ -26,7 +26,7 @@ typedef uint16_t track_t; // Midi track id type
 typedef uint8_t chan_t; // Midi channel id type
 typedef uint32_t TnC_t; // Any code that does `track * 16 + channel` must use this type
 typedef uint8_t msg_t; // Midi message type
-typedef uint32_t msgln_t; // Midi message length type (always 32bit unsigned)
+typedef uint64_t msgln_t; // Midi message length type (always 64bit unsigned)
 typedef int64_t fileln_t; // File length type (always 64bit signed)
 #ifndef BIG_INDEX
 typedef uint32_t idx_t; // Array indexing type
