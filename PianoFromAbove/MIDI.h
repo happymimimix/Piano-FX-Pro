@@ -140,7 +140,7 @@ public:
         return aWhiteCount[iMaxNote] - aWhiteCount[iMinNote];
     }
 
-    //Generally usefull static parsing functions
+    //Generally useful static parsing functions
     static fileln_t ParseVarNum(const unsigned char* pcData, fileln_t iMaxSize, uint64_t* piOut);
     static fileln_t MakeVarNum(uint64_t iData, unsigned char** ppcOut);
     static fileln_t Parse32Bit(const unsigned char* pcData, fileln_t iMaxSize, uint32_t* piOut);

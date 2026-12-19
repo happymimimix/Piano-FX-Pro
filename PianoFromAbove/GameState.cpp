@@ -516,7 +516,7 @@ void SplashScreen::RenderNote(MIDIChannelEvent* pNote, bool Highlight) {
     mms_t llNoteStart = pNote->GetAbsMicroSec();
     mms_t llNoteEnd = pNote->GetSister(m_vEvents)->GetAbsMicroSec();
 
-    ChannelSettings& csTrack = m_vTrackSettings[iTrack].aChannels[iChannel];
+    const ChannelSettings& csTrack = m_vTrackSettings[iTrack].aChannels[iChannel];
     // Compute true positions
     float x = GetNoteX(iNote);
     float y = round(m_fNotesY + m_fNotesCY * (1.0f - static_cast<float>(llNoteStart - m_llRndStartTime) / TimeSpan));
@@ -2074,7 +2074,7 @@ void MainScreen::RenderNotes() {
     m_pRenderer->SplitRect();
 
     auto PressAndBlend = [&](const MIDIChannelEvent* pEvent) __attribute__((always_inline)) {
-        ChannelSettings CS = m_vTrackSettings[pEvent->GetTrack() % MaxTrackColors].aChannels[pEvent->GetChannel()];
+        const ChannelSettings& CS = m_vTrackSettings[pEvent->GetTrack() % MaxTrackColors].aChannels[pEvent->GetChannel()];
         if (!CS.bHidden) {
             if (m_bMapVel) {
                 CS.iPrimaryRGB = CS.iPrimaryRGB & 0x00FFFFFF | ((pEvent->GetParam2() ^ 0x7F) << 24);
@@ -2142,7 +2142,7 @@ void MainScreen::RenderNotes() {
 }
 
 void MainScreen::RenderNote(const MIDIChannelEvent * pNote) {
-    ChannelSettings CS = m_vTrackSettings[pNote->GetTrack() % MaxTrackColors].aChannels[pNote->GetChannel()];
+    const ChannelSettings& CS = m_vTrackSettings[pNote->GetTrack() % MaxTrackColors].aChannels[pNote->GetChannel()];
     if (!CS.bHidden) { // Don't even upload this thing to the GPU if it's not visible. 
         key_t iNote = pNote->GetParam1();
         chan_t iChannel = pNote->GetChannel();

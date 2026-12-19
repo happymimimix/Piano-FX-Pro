@@ -174,7 +174,6 @@ void Util::HSVtoRGB(color_t H, color_t S, color_t V, color_t& R, color_t& G, col
     B = static_cast<color_t>((dB1 + m) * 255.0 + 0.5);
 }
 
-
 void Util::EncodeHSLShift(signed short H, signed char S, signed char L, color_t* Packed)
 {
     if (H < 0) {
